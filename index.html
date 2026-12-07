@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Panjalai Modern Rice Mill – Pure Quality. Freshly Milled.</title>
+<meta name="description" content="Sri Panjalai Modern Rice Mill, Chengalpattu – quality rice, bulk orders and paddy milling services.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ---------- Reset ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;border:0 solid #dde4dc}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;overflow-x:hidden;background:#f8f6ef;color:#242b25;font-family:'Poppins',sans-serif;font-size:16px;line-height:24px;font-weight:400;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;background:none}
+button{cursor:pointer}
+ul{list-style:none}
+h1,h2,h3,h4{font-size:inherit;font-weight:inherit}
+.hidden-lg-br{display:none}
+
+/* ---------- Tokens ---------- */
+:root{
+  --green:#244d35;--green-dark:#163d27;--green-deep:#0c3821;
+  --gold:#d8ad50;--gold-light:#e6bd69;--leaf:#557a46;
+  --muted:#59605a;--border:#dde4dc;--cream:#f1efe6;--ink:#242b25;--mint:#cdfcda;
+  --display:'Playfair Display',Georgia,serif;
+}
+
+/* ---------- Shared ---------- */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--gold)}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding-left:24px;padding-right:24px}
+.display{font-family:var(--display)}
+.heading{font-family:var(--display);font-size:30px;font-weight:700;line-height:1.25;letter-spacing:-.25px;color:var(--green)}
+.btn{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:8px;border-radius:10px;background:var(--green);padding:12px 24px;font-size:14px;line-height:20px;font-weight:600;letter-spacing:.25px;color:#fff;transition:background-color .15s}
+.btn:hover{background:var(--green-dark)}
+.btn-outline{background:#fff;color:var(--green);border:1px solid var(--green)}
+.btn-outline:hover{background:var(--cream)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-light)}
+.eyebrow{display:flex;align-items:center;gap:8px;font-size:14px;line-height:24px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;color:var(--leaf)}
+.eyebrow::before{content:"";display:block;width:24px;height:2px;background:var(--gold)}
+.eyebrow.dark{color:var(--gold)}
+.eyebrow.dark::before{display:none}
+.section-title{max-width:672px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.section-title p{font-size:16px;line-height:28px;color:var(--muted)}
+.icon{flex-shrink:0}
+
+/* ---------- Photos ---------- */
+.photo{overflow:hidden;background:var(--cream);aspect-ratio:4/3;border:1px solid var(--border);border-radius:18px;box-shadow:0 4px 6px -1px rgb(0 0 0/.1),0 2px 4px -2px rgb(0 0 0/.1)}
+.photo img,.photo svg{width:100%;height:100%;object-fit:cover}
+.photo--card{aspect-ratio:915/535}
+.photo--card img{object-fit:contain}
+.photo--product{aspect-ratio:auto;height:340px;padding:8px}
+.photo--product img{object-fit:contain}
+.photo--cover{padding:0;border:0;border-radius:0;box-shadow:none}
+.photo--cover img{object-fit:cover}
+
+/* ---------- Header ---------- */
+.site-header{border-bottom:1px solid var(--border);background:#fff}
+.header-inner{display:flex;align-items:center;gap:16px;width:100%;max-width:1280px;min-height:80px;margin:0 auto;padding:8px 24px}
+.brand{display:flex;min-width:0;min-height:44px;align-items:center;gap:12px}
+.logo{flex-shrink:0;height:48px;width:64px;border-radius:8px;object-fit:contain}
+.brand-name{max-width:190px;font-family:var(--display);font-size:14px;line-height:1.375;font-weight:700;color:var(--green)}
+.primary-nav{display:none;align-items:center;gap:16px}
+.primary-nav a{display:flex;min-height:44px;align-items:center;white-space:nowrap;font-size:14px;line-height:20px;font-weight:600;color:var(--muted)}
+.primary-nav a:hover{color:var(--green)}
+.header-cta{display:none;margin-left:auto;flex-shrink:0}
+.menu-btn{margin-left:auto;min-width:44px;min-height:44px;font-size:24px;line-height:32px}
+.mobile-nav{display:none;border-top:1px solid var(--border);padding:12px 24px}
+.mobile-nav.open{display:grid}
+.mobile-nav a:not(.btn){display:flex;min-height:44px;align-items:center;font-size:14px;line-height:20px}
+
+/* ---------- Hero ---------- */
+#home{padding-top:64px;padding-bottom:64px}
+.hero-grid{display:grid;align-items:center;gap:32px;grid-template-columns:minmax(0,1fr)}
+.hero-copy{display:flex;min-width:0;max-width:850px;flex-direction:column;align-items:flex-start;gap:24px}
+.hero-copy h1{font-family:var(--display);font-size:38px;line-height:1.18;font-weight:700;letter-spacing:-.5px;color:var(--green)}
+.hero-copy .lead{font-size:17px;line-height:28px;color:var(--muted)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;padding-top:4px}
+.trust{display:flex;width:100%;flex-wrap:wrap;gap:12px 24px;border-top:1px solid var(--border);padding-top:16px}
+.trust span{display:flex;align-items:center;gap:4px;font-size:14px;line-height:20px;font-weight:600}
+.product-card{min-width:0;overflow:hidden;border:1px solid var(--border);border-radius:18px;background:var(--cream);box-shadow:0 4px 6px -1px rgb(0 0 0/.1),0 2px 4px -2px rgb(0 0 0/.1)}
+.product-card-info{border-top:1px solid var(--border);background:#fff;padding:16px 20px}
+.product-card-info .t{font-family:var(--display);font-size:20px;line-height:28px;font-weight:600;color:var(--green)}
+.product-card-info .s{margin-top:4px;font-size:14px;line-height:20px;color:var(--muted)}
+.gallery-pair{display:grid;min-width:0;align-items:start;gap:32px;grid-template-columns:minmax(0,1fr)}
+.gallery-pair>div{min-width:0}
+.gallery-pair h2{margin-bottom:16px;font-family:var(--display);font-size:24px;line-height:32px;font-weight:600;color:var(--green)}
+#rice-brands{scroll-margin-top:24px}
+
+/* ---------- Gallery / carousel ---------- */
+.gallery{min-width:0;overflow:hidden;border:1px solid var(--border);border-radius:18px;background:#fff;box-shadow:0 4px 6px -1px rgb(0 0 0/.1),0 2px 4px -2px rgb(0 0 0/.1)}
+.g-viewport{overflow:hidden;background:var(--cream);touch-action:pan-y}
+.g-track{display:flex;transition:transform .7s ease-in-out}
+.g-slide{width:100%;min-width:0;flex-shrink:0}
+.g-info{padding:16px}
+.g-info>*+*{margin-top:12px}
+.g-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.g-caption{min-width:0}
+.g-title{font-size:16px;line-height:24px;font-weight:600;color:var(--green)}
+.g-detail{margin-top:4px;font-size:14px;line-height:20px;color:var(--muted)}
+.g-count{flex-shrink:0;padding-top:4px;font-size:12px;line-height:16px;font-weight:600;color:var(--muted)}
+.g-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--border);padding-top:12px}
+.g-dots,.g-nav{display:flex;gap:4px}
+.g-dot{display:flex;min-width:44px;min-height:44px;align-items:center;justify-content:center;border-radius:6px}
+.g-dot span{display:block;width:10px;height:10px;border-radius:999px;background:#75836c;transition:all .15s}
+.g-dot[aria-pressed="true"] span{width:24px;background:var(--green)}
+.g-btn{min-width:44px;min-height:44px;border-radius:8px;color:var(--green);font-size:20px;line-height:28px}
+.g-btn.arrow{border:1px solid var(--border)}
+.g-btn:hover{background:var(--cream)}
+.g-btn.play{padding:0 8px;font-size:14px;line-height:20px;font-weight:600}
+
+/* ---------- Achievements ---------- */
+#achievements{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--cream);padding:80px 0}
+.counters{display:grid;margin-top:32px;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.counter{display:flex;min-width:0;flex-direction:column;justify-content:space-between;gap:8px;border:1px solid var(--border);border-radius:16px;background:#fff;padding:24px}
+.counter-icon{display:flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:10px;background:var(--cream)}
+.counter-icon.warm{background:#ffefd5}
+.counter-body{margin-top:46px}
+.counter-body.tight{margin-top:0}
+.counter .heading{word-break:break-word}
+.counter-label{margin-top:4px;font-size:15px;line-height:24px;color:var(--muted)}
+
+/* ---------- About ---------- */
+#about{background:#fff;padding:80px 0}
+.about-grid{display:grid;align-items:center;gap:32px;grid-template-columns:minmax(0,1fr)}
+.about-copy{display:flex;min-width:0;flex-direction:column;align-items:flex-start;gap:16px}
+.about-text>*+*{margin-top:12px}
+.about-text{font-size:16px;line-height:28px;color:var(--muted)}
+.features{display:grid;width:100%;gap:16px;padding-top:8px;grid-template-columns:minmax(0,1fr)}
+.feature{border:1px solid var(--border);border-radius:12px;background:#f8f6ef;padding:16px}
+.feature h3{margin-top:4px;font-size:14px;line-height:20px;font-weight:600;letter-spacing:.25px;color:var(--green)}
+.feature p{margin-top:4px;font-size:14px;line-height:20px;color:var(--muted)}
+.about-copy .btn{margin-top:8px}
+
+/* ---------- Enquiry ---------- */
+#enquiry{position:relative;overflow:hidden;background:var(--green);padding:80px 0}
+.enquiry-deco{pointer-events:none;position:absolute;left:-48px;bottom:-48px;opacity:.1}
+.enquiry-grid{position:relative;display:grid;align-items:start;gap:32px;grid-template-columns:minmax(0,1fr)}
+.enquiry-copy{display:flex;min-width:0;flex-direction:column;gap:16px;padding-top:8px}
+.enquiry-copy .heading{color:#fff}
+.enquiry-copy>p{font-size:16px;line-height:28px;color:var(--mint)}
+.enquiry-row{display:flex;align-items:center;gap:16px}
+.enquiry-row.first{padding-top:16px}
+.enquiry-row .ic{display:flex;width:44px;height:44px;flex-shrink:0;align-items:center;justify-content:center;border-radius:10px;background:var(--green-deep)}
+.enquiry-row strong{font-weight:600;color:#fff}
+.enquiry-row p{font-size:15px;line-height:24px;color:var(--mint)}
+.upi{margin-top:8px;border:1px solid #3e674d;border-radius:14px;background:var(--green-deep);padding:16px}
+.upi h3{font-size:14px;line-height:20px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;color:var(--gold)}
+.upi-id{margin-top:8px;word-break:break-all;font-size:18px;line-height:28px;font-weight:600;color:#fff}
+.upi-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.upi-actions .btn{padding:8px 16px;min-height:44px}
+.upi-actions .btn-ghost{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.upi-actions .btn-ghost:hover{background:rgb(216 173 80/.12)}
+.upi small{display:block;margin-top:8px;font-size:12px;line-height:16px;color:var(--mint)}
+.enquiry-form{position:relative;display:grid;min-width:0;gap:16px;border:1px solid var(--border);border-radius:18px;background:#fff;padding:24px;font-size:14px;line-height:20px;color:var(--ink);box-shadow:0 10px 15px -3px rgb(0 0 0/.1),0 4px 6px -4px rgb(0 0 0/.1);grid-template-columns:minmax(0,1fr)}
+.enquiry-form label{display:block;min-width:0;font-weight:600}
+.field{display:block;margin-top:4px;min-height:52px;width:100%;min-width:0;border:1px solid var(--border);border-radius:10px;background:#fff;padding:12px 16px;font-size:16px;line-height:24px;font-weight:400;color:var(--ink)}
+.field::placeholder{color:var(--muted);opacity:1}
+.enquiry-form .btn{width:100%}
+.btn[disabled]{opacity:.7;cursor:not-allowed}
+.form-note{text-align:center;font-size:14px;line-height:20px;color:var(--muted)}
+.form-status{display:none;border-radius:8px;background:var(--cream);padding:12px;font-size:14px;line-height:24px;color:var(--green)}
+.form-status.show{display:block}
+.form-status.error{background:#fdecea;color:#8a1f17}
+
+/* ---------- Visiting card ---------- */
+#visiting-card{border-top:1px solid var(--border);background:var(--cream);padding:64px 0}
+.vc-grid{display:grid;align-items:center;gap:32px;grid-template-columns:minmax(0,1fr)}
+.vc-grid>div{min-width:0}
+.vc-grid h2{margin-top:16px}
+.vc-grid p.d{margin-top:16px;font-size:16px;line-height:28px;color:var(--muted)}
+.vc-grid .btn{margin-top:24px}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--green);padding:80px 0 24px;font-size:14px;line-height:24px;color:var(--mint)}
+.footer-grid{display:grid;gap:32px;padding-bottom:32px;grid-template-columns:minmax(0,1fr)}
+.footer-grid>*{min-width:0}
+.footer-logo{display:inline-flex;min-height:44px;border-radius:8px}
+.footer-logo .logo{height:auto;width:100%;max-width:280px}
+.footer-about p{margin-top:16px}
+.footer-about .btn{margin-top:20px}
+.site-footer h3{margin-bottom:8px;font-size:16px;line-height:24px;font-weight:600;color:var(--gold)}
+.site-footer h4{margin:16px 0 8px;font-size:16px;line-height:24px;font-weight:600;color:var(--gold)}
+.footer-links a,.footer-contact a{display:flex;min-height:44px;align-items:center}
+.footer-contact a.email{word-break:break-all}
+.footer-contact p{margin-top:8px}
+.footer-hours p+p{margin-top:8px}
+.social{display:flex;flex-wrap:wrap;gap:8px}
+.social a{display:flex;min-height:44px;align-items:center;border-radius:10px;background:var(--green-deep);padding:0 12px;font-size:14px;line-height:20px;font-weight:600}
+.copyright{border-top:1px solid #3e674d;padding-top:24px}
+
+/* ---------- Breakpoints ---------- */
+@media (min-width:640px){
+  .features{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:800px){
+  .wrap{padding-left:48px;padding-right:48px}
+  .header-inner{padding-left:32px;padding-right:32px}
+  .logo{height:56px;width:80px}
+  .brand-name{max-width:none;white-space:nowrap}
+  .heading{font-size:38px;line-height:46px}
+  .hero-copy h1{font-size:44px}
+  #home{padding-top:80px;padding-bottom:80px}
+  .photo--product{height:380px}
+  .gallery-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g-info{padding:20px}
+  .about-grid,.vc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .enquiry-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .enquiry-copy{grid-column:span 5}
+  .enquiry-form-col{grid-column:span 7}
+  .enquiry-form{padding:32px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .enquiry-form .span2{grid-column:span 2}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1024px){
+  .wrap{padding-left:88px;padding-right:88px}
+  .header-inner{gap:24px}
+  .primary-nav{display:flex}
+  .menu-btn,.mobile-nav,.mobile-nav.open{display:none}
+  .hidden-lg-br{display:inline}
+  .hero-grid{gap:40px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-copy h1{font-size:52px;line-height:60px}
+  .photo--product{height:420px}
+  .gallery-pair{grid-column:span 2}
+  .counters{gap:24px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .footer-about{grid-column:span 4}
+  .footer-links{grid-column:span 2}
+  .footer-contact{grid-column:span 3}
+  .footer-hours{grid-column:span 3}
+}
+@media (min-width:1280px){
+  .header-cta{display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){
+  .g-track{transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#home" class="brand">
+      <img class="logo" src="assets/panjalai-logo.png" alt="Sri Panjalai Modern Rice Mill" data-fallback="logo">
+      <span class="brand-name">SRI PANJALAI MODERN RICE MILL</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#rice-brands">Our Rice Brands</a>
+      <a href="#about">About Us</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <a href="#enquiry" class="btn header-cta">Get a Quote</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-navigation">☰</button>
+  </div>
+  <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+    <a href="#home">Home</a>
+    <a href="#rice-brands">Our Rice Brands</a>
+    <a href="#about">About Us</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#enquiry" class="btn">Get a Quote</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Quality you can trust</p>
+        <h1>Pure Quality. Freshly Milled.<br class="hidden-lg-br"> Trusted by Generations.</h1>
+        <p class="lead">At Sri Panjalai Modern Rice Mill, we believe every grain tells a story of quality and care. With modern milling techniques and a commitment to excellence, we bring you carefully processed rice that makes every meal special.</p>
+        <div class="hero-actions">
+          <a href="#enquiry" class="btn">Get a Quote <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+        <div class="trust">
+          <span><img class="icon" src="assets/532eb.svg" alt="" data-fallback="icon">Quality Rice</span>
+          <span><img class="icon" src="assets/3121b.svg" alt="" data-fallback="icon">Modern Milling</span>
+          <span><img class="icon" src="assets/55e48.svg" alt="" data-fallback="icon">Customer Satisfaction</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="photo photo--product"><img src="assets/vinayagar-rice-bag.webp" alt="Sri Selva Vinayagar brand rice bag from Sri Panjalai Modern Rice Mill" data-fallback="photo"></div>
+        <div class="product-card-info">
+          <p class="t">Sri Selva Vinayagar Rice</p>
+          <p class="s">Quality rice, packaged with care.</p>
+        </div>
+      </div>
+
+      <div class="gallery-pair">
+        <div>
+          <h2>Our Mill</h2>
+          <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Mill photos">
+            <div class="g-viewport"><div class="g-track">
+              <div class="g-slide" role="group" aria-roledescription="slide" data-title="Inside our mill" data-detail="Our rice processing and milling equipment.">
+                <div class="photo photo--product photo--cover"><img src="assets/milling-machinery.webp" alt="Our rice processing and milling equipment." data-fallback="photo"></div>
+              </div>
+              <div class="g-slide" role="group" aria-roledescription="slide" data-title="Where quality begins" data-detail="Our mill, storage area, and loading entrance.">
+                <div class="photo photo--product photo--cover"><img src="assets/mill-front.webp" alt="Our mill, storage area, and loading entrance." data-fallback="photo"></div>
+              </div>
+              <div class="g-slide" role="group" aria-roledescription="slide" data-title="Visit our mill" data-detail="Look for our sign at the roadside entrance.">
+                <div class="photo photo--product photo--cover"><img src="assets/mill-entrance.webp" alt="Look for our sign at the roadside entrance." data-fallback="photo"></div>
+              </div>
+            </div></div>
+            <div class="g-info">
+              <div class="g-top">
+                <div class="g-caption"><p class="g-title"></p><p class="g-detail"></p></div>
+                <span class="g-count"></span>
+              </div>
+              <div class="g-controls">
+                <div class="g-dots"></div>
+                <div class="g-nav">
+                  <button type="button" class="g-btn arrow g-prev" aria-label="Previous photo">←</button>
+                  <button type="button" class="g-btn play g-play"></button>
+                  <button type="button" class="g-btn arrow g-next" aria-label="Next photo">→</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="rice-brands">
+          <h2>Our Rice Brands</h2>
+          <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Rice bag photos">
+            <div class="g-viewport"><div class="g-track">
+              <div class="g-slide" role="group" aria-roledescription="slide" data-title="Sri Selva Vinayagar Rice" data-detail="Our green Vinayagar brand rice bag.">
+                <div class="photo photo--product"><img src="assets/vinayagar-rice-bag.webp" alt="Our green Vinayagar brand rice bag." data-fallback="photo"></div>
+              </div>
+              <div class="g-slide" role="group" aria-roledescription="slide" data-title="Palani Murugan Ponni Rice" data-detail="Our Palani Murugan No. 1 Ponni rice packaging.">
+                <div class="photo photo--product"><img src="assets/palani-murugan-rice-bag.webp" alt="Our Palani Murugan No. 1 Ponni rice packaging." data-fallback="photo"></div>
+              </div>
+            </div></div>
+            <div class="g-info">
+              <div class="g-top">
+                <div class="g-caption"><p class="g-title"></p><p class="g-detail"></p></div>
+                <span class="g-count"></span>
+              </div>
+              <div class="g-controls">
+                <div class="g-dots"></div>
+                <div class="g-nav">
+                  <button type="button" class="g-btn arrow g-prev" aria-label="Previous photo">←</button>
+                  <button type="button" class="g-btn play g-play"></button>
+                  <button type="button" class="g-btn arrow g-next" aria-label="Next photo">→</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS ================= -->
+  <section id="achievements">
+    <div class="wrap">
+      <div class="section-title">
+        <h2 class="heading">A Commitment to Quality<br>That Speaks for Itself</h2>
+        <p>Our journey is built on hard work, consistent quality, and the trust of our customers. Every step of our milling process reflects our dedication to delivering rice that meets expectations.</p>
+      </div>
+      <div class="counters">
+        <article class="counter">
+          <span class="counter-icon"><img src="assets/6b3cf.svg" alt="" data-fallback="icon"></span>
+          <div class="counter-body"><p class="heading">25+</p><p class="counter-label">Years of Experience</p></div>
+        </article>
+        <article class="counter">
+          <span class="counter-icon"><img src="assets/1ac3c.svg" alt="" data-fallback="icon"></span>
+          <div class="counter-body"><p class="heading">1 Lakh+</p><p class="counter-label">Happy Customers</p></div>
+        </article>
+        <article class="counter">
+          <span class="counter-icon"><img src="assets/bc45c.svg" alt="" data-fallback="icon"></span>
+          <div class="counter-body tight"><p class="heading">60<br>Tons/Day</p><p class="counter-label">Rice Processing Capacity</p></div>
+        </article>
+        <article class="counter">
+          <span class="counter-icon warm"><img src="assets/babc9.svg" alt="" data-fallback="icon"></span>
+          <div class="counter-body"><p class="heading">100%</p><p class="counter-label">Customer Satisfaction*</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="photo"><img src="assets/mill-wide.webp" alt="Sri Panjalai Modern Rice Mill building with paddy sacks and a truck at the loading entrance" data-fallback="photo"></div>
+      <div class="about-copy">
+        <p class="eyebrow">About our mill</p>
+        <h2 class="heading">More Than a Rice Mill – A Promise of Quality and Trust</h2>
+        <div class="about-text">
+          <p>At Sri Panjalai Modern Rice Mill, rice processing is more than just a business; it's a responsibility we take seriously.</p>
+          <p>We combine modern milling technology with careful quality practices to ensure that every batch of rice is processed with attention and care. From selecting the paddy to the final stages of processing, we focus on maintaining consistency, cleanliness, and quality.</p>
+          <p>Our goal is simple: to provide dependable rice products and milling services while building long-lasting relationships with our customers.</p>
+        </div>
+        <div id="services" class="features">
+          <article class="feature"><img src="assets/1f303.svg" alt="" data-fallback="icon"><h3>Modern Milling Technology</h3><p>Efficient processing with modern equipment.</p></article>
+          <article class="feature"><img src="assets/2ad39.svg" alt="" data-fallback="icon"><h3>Quality-Focused Processing</h3><p>Careful attention at every stage.</p></article>
+          <article class="feature"><img src="assets/cac81.svg" alt="" data-fallback="icon"><h3>Customer Commitment</h3><p>Building relationships through dependable service.</p></article>
+          <article class="feature"><img src="assets/704a8.svg" alt="" data-fallback="icon"><h3>Consistent Quality</h3><p>Working towards reliable quality in every batch.</p></article>
+        </div>
+        <a href="#services" class="btn">Learn More About Us <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ENQUIRY (FORM + PAYMENT) ================= -->
+  <section id="enquiry">
+    <div class="enquiry-deco"><img src="assets/c4bad.svg" alt="" data-fallback="none"></div>
+    <div class="wrap enquiry-grid">
+      <div class="enquiry-copy">
+        <p class="eyebrow dark">Get in touch</p>
+        <h2 class="heading">Looking for Quality<br>Rice or Reliable<br>Milling Services?</h2>
+        <p>We're just a message away! Whether you're interested in our rice products, bulk orders, or milling services, our team is happy to help. Share your requirements, and we'll get back to you with the right information.</p>
+        <div class="enquiry-row first"><span class="ic"><img src="assets/8dc67.svg" alt="" data-fallback="icon"></span><strong>Let's discuss your requirements.</strong></div>
+        <div class="enquiry-row"><span class="ic"><img src="assets/47dfc.svg" alt="" data-fallback="icon"></span><p>Retail, wholesale bulk orders &amp; custom paddy milling enquiries welcome.</p></div>
+
+        <!-- Payment -->
+        <div class="upi" id="payment">
+          <h3>Pay via UPI</h3>
+          <p class="upi-id" id="upiId">badrinath5105@icici</p>
+          <div class="upi-actions">
+            <a class="btn btn-gold" href="upi://pay?pa=badrinath5105@icici&amp;pn=Sri%20Panjalai%20Modern%20Rice%20Mill&amp;cu=INR">Pay Now</a>
+            <button type="button" class="btn btn-ghost" id="copyUpi">Copy UPI ID</button>
+          </div>
+          <small>Works with Google Pay, PhonePe, Paytm and any UPI app. "Pay Now" opens your UPI app on mobile.</small>
+        </div>
+      </div>
+
+      <div class="enquiry-form-col">
+        <form class="enquiry-form" id="enquiryForm" novalidate>
+          <label>Full Name<input class="field" aria-label="Full Name" name="name" required autocomplete="name" placeholder="Enter your full name"></label>
+          <label>Phone Number<input class="field" aria-label="Phone Number" name="phone" required type="tel" autocomplete="tel" pattern="[+0-9 ()\-]{10,18}" placeholder="+91 XXXXX XXXXX"></label>
+          <label class="span2">Email Address<input class="field" aria-label="Email Address" name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+          <button type="submit" class="btn span2" id="submitBtn">Submit Your Enquiry <span aria-hidden="true">➤</span></button>
+          <p class="form-note span2">We'll use these details only to respond to your enquiry.</p>
+          <p class="form-status span2" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VISITING CARD ================= -->
+  <section id="visiting-card" aria-labelledby="visiting-card-heading">
+    <div class="wrap vc-grid">
+      <div>
+        <p class="eyebrow">Keep in touch</p>
+        <h2 id="visiting-card-heading" class="heading">Our Visiting Card</h2>
+        <p class="d">Keep our details handy for rice purchases, bulk orders, and milling enquiries.</p>
+        <a href="assets/contact-card-updated.webp" download="Sri-Panjalai-Visiting-Card.webp" class="btn">Download Visiting Card</a>
+      </div>
+      <div><div class="photo photo--card"><img src="assets/contact-card-updated.webp" alt="Sri Panjalai Modern Rice Mill visiting card with address, phone numbers, and email" data-fallback="photo"></div></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="footer-logo" aria-label="Sri Panjalai Modern Rice Mill home"><img class="logo" src="assets/panjalai-logo.png" alt="Sri Panjalai Modern Rice Mill" data-fallback="logo-footer"></a>
+        <p>Committed to quality, consistency, and customer satisfaction. At Sri Panjalai Modern Rice Mill, we work towards bringing dependable rice products and milling services to our customers.</p>
+        <a href="https://wa.me/919944351084" target="_blank" rel="noreferrer" class="btn btn-gold">Chat on WhatsApp</a>
+      </div>
+      <nav class="footer-links" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#rice-brands">Our Rice Brands</a>
+        <a href="#about">About Us</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#enquiry">Enquiry</a>
+        <a href="#visiting-card">Visiting Card</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <div class="footer-contact">
+        <h3>Contact Details</h3>
+        <a href="tel:+919944351084">Phone: +91 99443 51084</a>
+        <a class="email" href="mailto:panjalairicemill@gmail.com">Email: panjalairicemill@gmail.com</a>
+        <p>Address: 96/1A, Keezhavedu Village, Melleripakkam Post, Chengalpattu - 603002</p>
+      </div>
+      <div class="footer-hours">
+        <h3>Business Hours</h3>
+        <p>Monday – Sunday: 6:00 AM – 9:00 PM</p>
+        <p>Open all 7 days</p>
+        <h4>Follow Us</h4>
+        <div class="social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://wa.me/919944351084" target="_blank" rel="noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Sri Panjalai Modern Rice Mill. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ====== CONFIG ====== */
+  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxbdH2QIcwTe3I64cVAgTGZIx8hd_9pnx18ThuYKoppSJtEcHU-XRWhe1UnNdgnqWN8/exec";
+
+  /* ====== Mobile menu ====== */
+  var menuBtn = document.getElementById("menuBtn");
+  var mobileNav = document.getElementById("mobile-navigation");
+  menuBtn.addEventListener("click", function () {
+    var open = mobileNav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.textContent = open ? "×" : "☰";
+  });
+  mobileNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      mobileNav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    }
+  });
+
+  /* ====== Image / icon fallbacks (when an asset is missing) ====== */
+  var PHOTO_SVG = '<svg role="img" aria-label="__ALT__" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">' +
+    '<rect width="600" height="450" fill="#e7ead9"/><circle cx="460" cy="100" r="48" fill="#d8ad50"/>' +
+    '<path d="M0 290 Q150 170 330 300 T600 260 V450 H0Z" fill="#557a46"/><path d="M0 360 Q240 220 600 360 V450 H0Z" fill="#244d35"/>' +
+    '<g stroke="#e5c77c" stroke-width="6" fill="#e5c77c"><path d="M275 390V160M275 240L235 200M275 270L315 230" fill="none"/>' +
+    '<ellipse cx="275" cy="160" rx="10" ry="24"/><ellipse cx="235" cy="200" rx="10" ry="24" transform="rotate(-35 235 200)"/>' +
+    '<ellipse cx="315" cy="230" rx="10" ry="24" transform="rotate(35 315 230)"/></g>' +
+    '<text x="300" y="425" text-anchor="middle" fill="#fff" font-size="18">Quality rice, from field to table</text></svg>';
+  var LOGO_SVG = '<svg role="img" aria-label="Sri Panjalai Modern Rice Mill" viewBox="0 0 210 80" class="__CLS__">' +
+    '<rect width="210" height="80" rx="8" fill="#244d35"/>' +
+    '<text x="105" y="35" text-anchor="middle" fill="#fff4d3" font-size="23" font-family="serif">SRI PANJALAI</text>' +
+    '<text x="105" y="57" text-anchor="middle" fill="#fff4d3" font-size="13">MODERN RICE MILL</text></svg>';
+  var ICON_SVG = '<svg aria-hidden="true" class="icon" width="20" height="20" viewBox="0 0 20 20" style="color:#557a46">' +
+    '<circle cx="10" cy="10" r="7" fill="none" stroke="currentColor"/><path d="m6 10 3 3 5-6" fill="none" stroke="currentColor"/></svg>';
+
+  function swapFallback(img) {
+    if (img.dataset.failed) return;
+    img.dataset.failed = "1";
+    var kind = img.getAttribute("data-fallback");
+    if (kind === "photo") {
+      img.parentNode.innerHTML = PHOTO_SVG.replace("__ALT__", (img.alt || "").replace(/"/g, "&quot;"));
+      return;
+    }
+    if (kind === "logo" || kind === "logo-footer") {
+      var holder = document.createElement("span");
+      holder.innerHTML = LOGO_SVG.replace("__CLS__", "logo");
+      var svg = holder.firstChild;
+      if (kind === "logo-footer") { svg.style.cssText = "height:80px;width:210px;max-width:100%"; }
+      img.parentNode.replaceChild(svg, img);
+      return;
+    }
+    if (kind === "icon") {
+      var h = document.createElement("span");
+      h.innerHTML = ICON_SVG;
+      img.parentNode.replaceChild(h.firstChild, img);
+      return;
+    }
+    img.style.display = "none";
+  }
+  document.addEventListener("error", function (e) {
+    if (e.target && e.target.tagName === "IMG" && e.target.hasAttribute("data-fallback")) swapFallback(e.target);
+  }, true);
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-fallback]"), function (img) {
+    if (img.complete && img.naturalWidth === 0) swapFallback(img);
+  });
+
+  /* ====== Carousels ====== */
+  function initGallery(root) {
+    var track = root.querySelector(".g-track");
+    var slides = root.querySelectorAll(".g-slide");
+    var titleEl = root.querySelector(".g-title");
+    var detailEl = root.querySelector(".g-detail");
+    var countEl = root.querySelector(".g-count");
+    var caption = root.querySelector(".g-caption");
+    var dotsWrap = root.querySelector(".g-dots");
+    var playBtn = root.querySelector(".g-play");
+    var viewport = root.querySelector(".g-viewport");
+    var n = slides.length, active = 0, hovered = false, focused = false, touchStart = null;
+    var playing = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    var dots = [];
+
+    Array.prototype.forEach.call(slides, function (s, i) {
+      s.setAttribute("aria-label", (i + 1) + " of " + n + ": " + s.getAttribute("data-title"));
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "g-dot";
+      b.setAttribute("aria-label", "Show " + s.getAttribute("data-title"));
+      b.innerHTML = "<span></span>";
+      b.addEventListener("click", function () { go(i); });
+      dotsWrap.appendChild(b);
+      dots.push(b);
+    });
+
+    function render() {
+      track.style.transform = "translateX(-" + (active * 100) + "%)";
+      Array.prototype.forEach.call(slides, function (s, i) { s.setAttribute("aria-hidden", String(i !== active)); });
+      titleEl.textContent = slides[active].getAttribute("data-title");
+      detailEl.textContent = slides[active].getAttribute("data-detail");
+      countEl.textContent = (active + 1) + " / " + n;
+      caption.setAttribute("aria-live", playing ? "off" : "polite");
+      dots.forEach(function (d, i) { d.setAttribute("aria-pressed", String(i === active)); });
+      playBtn.textContent = playing ? "Pause" : "Play";
+      playBtn.setAttribute("aria-pressed", String(playing));
+      playBtn.setAttribute("aria-label", playing ? "Pause slideshow" : "Play slideshow");
+    }
+    function go(i) { active = (i + n) % n; playing = false; render(); }
+
+    root.querySelector(".g-prev").addEventListener("click", function () { go(active - 1); });
+    root.querySelector(".g-next").addEventListener("click", function () { go(active + 1); });
+    playBtn.addEventListener("click", function () { playing = !playing; render(); });
+    root.addEventListener("mouseenter", function () { hovered = true; });
+    root.addEventListener("mouseleave", function () { hovered = false; });
+    root.addEventListener("focusin", function () { focused = true; });
+    root.addEventListener("focusout", function (e) { if (!root.contains(e.relatedTarget)) focused = false; });
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); }
+    });
+    viewport.addEventListener("touchstart", function (e) { touchStart = e.touches[0].clientX; }, { passive: true });
+    viewport.addEventListener("touchend", function (e) {
+      if (touchStart !== null) {
+        var d = touchStart - e.changedTouches[0].clientX;
+        if (Math.abs(d) > 40) go(active + (d > 0 ? 1 : -1));
+      }
+      touchStart = null;
+    }, { passive: true });
+    setInterval(function () {
+      if (playing && !hovered && !focused) { active = (active + 1) % n; render(); }
+    }, 5500);
+    render();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".gallery"), initGallery);
+
+  /* ====== Copy UPI ID ====== */
+  var copyBtn = document.getElementById("copyUpi");
+  copyBtn.addEventListener("click", function () {
+    var id = document.getElementById("upiId").textContent.trim();
+    function done() {
+      copyBtn.textContent = "Copied ✓";
+      setTimeout(function () { copyBtn.textContent = "Copy UPI ID"; }, 2000);
+    }
+    function fallback() {
+      var t = document.createElement("textarea");
+      t.value = id; t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); done(); } catch (err) {}
+      document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(id).then(done, fallback);
+    } else { fallback(); }
+  });
+
+  /* ====== Enquiry form -> Google Sheets (Apps Script) ====== */
+  var form = document.getElementById("enquiryForm");
+  var statusEl = document.getElementById("formStatus");
+  var submitBtn = document.getElementById("submitBtn");
+  var btnHTML = submitBtn.innerHTML;
+
+  function showSuccess() {
+    statusEl.className = "form-status span2 show";
+    statusEl.textContent = "Thank you! Your enquiry has been sent. Our team will get back to you shortly.";
+    form.reset();
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = btnHTML;
+  }
+  function showError() {
+    statusEl.className = "form-status span2 show error";
+    statusEl.textContent = "Sorry, we couldn't send your enquiry. Please try again, or call / WhatsApp us directly.";
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = btnHTML;
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    statusEl.className = "form-status span2";
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+
+    var name = form.elements["name"].value.trim();
+    var email = form.elements["email"].value.trim();
+    var phone = form.elements["phone"].value.trim();
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending…";
+
+    var url = SCRIPT_URL + "?" + new URLSearchParams({ name: name, email: email, phone: phone });
+    fetch(url, { method: "GET", mode: "no-cors" })
+      .then(function () { showSuccess(); })
+      .catch(function () { showError(); });
+  });
+})();
+</script>
+</body>
+</html>
